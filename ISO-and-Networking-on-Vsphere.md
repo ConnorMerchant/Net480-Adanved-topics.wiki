@@ -1,0 +1,1 @@
+Log onto your ESXI that was set up in the hypervisor lab
