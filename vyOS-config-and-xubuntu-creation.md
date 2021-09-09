@@ -18,7 +18,8 @@ Image 8
 
 Now power the machine back on and start the configuring process using the following commands.
 
-``` configure
+``` 
+configure
 
 set interface ethernet eth0 address 192.168.3.42/23
 
@@ -53,4 +54,4 @@ commit
 save
 
 ```
-images from show interface and show service
+images from show interface and show service and show nat
