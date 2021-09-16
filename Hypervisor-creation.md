@@ -1,4 +1,4 @@
-#Creating an esxi on Super-ipmi
+# Creating an esxi on Super-ipmi
 
 Go to https://super-ipmi2.cyber.local and log in 
 
