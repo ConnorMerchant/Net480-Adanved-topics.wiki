@@ -55,3 +55,27 @@ save
 
 ```
 images from show interface and show service and show nat
+
+## Ubuntu creation 
+
+create the new vm using the ISO for ubuntu. The setting need to be adjusted to match the ones in the screenshot bellow.Make sure to set the cd drive to the iso and then change it once installation is finished. network adapter needs to be set to vw network for setup then switched to 480wan once the guide says to.
+
+image 7
+
+once the machine has been created we need to prep and pull down the 480 repo. This is done with the following commands
+
+``` git clone https://github.com/gmcyber/480share
+
+cd 480share/ 
+
+chmod +x ubuntu-sealer.sh
+sudo ./ubuntu-sealer.sh
+sudo shutdown -h now
+
+```
+
+In vmware change the cd drive to host and select connect at power on. 
+
+Now we need to take a clone of this VM done in the same way that the snapshot was created before.
+
+Once the snapshot has been taken we can adjust the VM more towards our needs.
