@@ -64,7 +64,8 @@ image 7
 
 once the machine has been created we need to prep and pull down the 480 repo. This is done with the following commands
 
-``` git clone https://github.com/gmcyber/480share
+``` 
+git clone https://github.com/gmcyber/480share
 
 cd 480share/ 
 
@@ -78,4 +79,6 @@ In vmware change the cd drive to host and select connect at power on.
 
 Now we need to take a clone of this VM done in the same way that the snapshot was created before.
 
-Once the snapshot has been taken we can adjust the VM more towards our needs.
+Once the snapshot has been taken we can adjust the VM more towards our needs. This is done by changing the username and adjusting the network connection. Set the adapter to the 480 wan in Vmware and on the machine manually set the IP address to match the screenshot.
+
+image
