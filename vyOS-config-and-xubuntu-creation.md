@@ -14,7 +14,6 @@ Once it is done you need to power off the machine using the command
 
 Now that the machine is powered off take a snap shot of the FW vm. First you need to adjust the settings of the machine and change the cd to host device and unselect connect at power on once that is save you can take the snap shot. This is done by right clicking on the vm and selecting the take snapshot option.
 
-Image 8
 
 Now power the machine back on and start the configuring process using the following commands.
 
@@ -60,7 +59,7 @@ images from show interface and show service and show nat
 
 create the new vm using the ISO for ubuntu. The setting need to be adjusted to match the ones in the screenshot bellow.Make sure to set the cd drive to the iso and then change it once installation is finished. network adapter needs to be set to vw network for setup then switched to 480wan once the guide says to.
 
-image 7
+![](https://github.com/ConnorMerchant/Net480-Adanved-topics/blob/main/Capture%208.PNG)
 
 once the machine has been created we need to prep and pull down the 480 repo. This is done with the following commands
 
@@ -81,4 +80,4 @@ Now we need to take a clone of this VM done in the same way that the snapshot wa
 
 Once the snapshot has been taken we can adjust the VM more towards our needs. This is done by changing the username and adjusting the network connection. Set the adapter to the 480 wan in Vmware and on the machine manually set the IP address to match the screenshot.
 
-image
+![](https://github.com/ConnorMerchant/Net480-Adanved-topics/blob/main/Capture7.PNG)
