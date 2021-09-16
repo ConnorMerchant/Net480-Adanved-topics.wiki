@@ -4,7 +4,7 @@ Go to https://super-ipmi2.cyber.local and log in
 
 once logged in navigate to virtual media and select cd-ROM image then fill out the information to path to the ISO that you need. 
 
-Image 
+![](https://github.com/ConnorMerchant/Net480-Adanved-topics/blob/main/Capture%201.PNG)
 
 once you have the ISO on super impi go to remote control and select iKVM/HTNL5 and select the button to launch the server manager. 
 
@@ -21,7 +21,7 @@ In the network configuration select ipv4 and set address to static and enter pro
 Then Set DNS in the same area changing the name to super 2 and finally check the DNS suffix which should be cyber.local
 
 
-Image 2
+![](https://github.com/ConnorMerchant/Net480-Adanved-topics/blob/main/Capture%202.PNG)
 
 Once this is configured save changes and go back using esc.
 
