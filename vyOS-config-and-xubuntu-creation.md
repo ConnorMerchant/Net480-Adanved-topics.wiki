@@ -53,7 +53,9 @@ commit
 save
 
 ```
-images from show interface and show service and show nat
+![](https://github.com/ConnorMerchant/Net480-Adanved-topics/blob/main/Capture%209.PNG)
+
+![](https://github.com/ConnorMerchant/Net480-Adanved-topics/blob/main/Capture%2010.PNG)
 
 ## Ubuntu creation 
 
