@@ -31,6 +31,57 @@ You can check that the user has been created and is in the proper group by using
 Get-LocalGroupMember -Group Administrators 
 ```
 
+Image 2
+
+Next thing we need is to install SSH onto the server for remote access and management.Use the following command to do that.
+
+``` 
+Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0 
+
+Start-Service sshd
+
+Set-Service -Name sshd -StartupType Automatic
+
+Set-ItemProperty "HKLM:\Software\Microsoft\Poershell\1\ShellIds" -Name ConsolePrompting -Value $true
+
+New-ItemProperty -Path HKLM:\Software\OpenSSH -Name DefaultShell -Value "c:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force
+
+
+```
+
+Once SSH has been set up go back into VMware and install VMwaretools onto the DC this can be found by right clicking the VM and then look under guestOS
+
+Next step is to go back into the VM and use the Disk Cleanup tool to get rid of unnecessary files 
+
+Once that is complete we can uses Sysprep in the cli to finish prepping the machine. We need to first grab a script for it. The script can be retrieved with this command
+
+```
+
+wget http://raw.githubusercontent.com/gmcyber/4809share/master/unattend.xml -Outfile C:\unattend.xml 
+
+```
+
+Once you have this open up CMD and run the command 
+
+```
+C:\Windows\System32\Sysprep\sysprep.exe /oobe /generalize /unattend:C:\unattend.xml
+
+```
+
+If this error occurs reboot your system and try again
+
+image 3
+
+if it was successful it will show this.
+
+image 4 
+
+Once this goes through your machine will power down.
+
+Change the the CD drive to host and then snapshot this as a baseline. 
+
+
+
 
 
 
