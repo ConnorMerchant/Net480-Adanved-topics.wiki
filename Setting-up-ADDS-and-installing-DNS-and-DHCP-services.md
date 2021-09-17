@@ -28,4 +28,10 @@ Now that we are on the 480 network we need to change the networking and IP confi
 
 To change the IP Address, Subnet, Default Gateway and Host name using powershell and ``` sconfig ``` Do it in this order because the server will restart when you change the name.
 
+Now that this is complete we will switch over to doing this remote from our Ubuntu vm using SSH and the deployer account we previously created. 
+
+
+
+
+
   
