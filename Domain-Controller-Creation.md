@@ -8,8 +8,32 @@ Once the vm is created power it on and follow the installation wizard. Be sure t
 
 Once the window machine has booted back up allow it to connect to the network and then open up powershell as an admin 
 
-use the command ``` sconfig ``` to open up the config menu. once here switch updates to Manuel and then install updates.
+use the command ``` sconfig ``` to open up the config menu. once here switch updates to Manuel and then install updates. The date and time will also need to be set to the desired zone for this I used eastern time.
 
 ![](https://github.com/ConnorMerchant/Net480-Adanved-topics/blob/main/Milestone%202%20Capture%202.PNG)
+
+This process takes a large amount of time and the server will need to restart multiple times most likely.
+
+After updates are done you need to create a User using power shell. This will be our deployer user.
+
+```
+$Password = Read-Host -AsSecureString
+
+# Enter your password
+
+New-LocalUser "deployer" -Password $Password -Description "Deployer"
+
+```
+
+You can check that the user has been created and is in the proper group by using the command
+
+```
+Get-LocalGroupMember -Group Administrators 
+```
+
+
+
+
+
 
 
