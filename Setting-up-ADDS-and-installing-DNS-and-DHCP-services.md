@@ -31,7 +31,70 @@ To change the IP Address, Subnet, Default Gateway and Host name using powershell
 Now that this is complete we will switch over to doing this remote from our Ubuntu vm using SSH and the deployer account we previously created. 
 
 
+## ADDS
+
+We need to install and set up AD first use the following commands to do so
+
+```
+Install-WindowsFeature -Name AD-Domain-Services -IncludeManagementTools
+
+Get-Command -Module ADDSDeployment
+
+Install-ADDSForest -DomainName “yourname.local”
+
+```
+
+It will then prompt you for a password and will need to restart 
+
+image 5
 
 
+Give your server time to restart and connect in again using ssh
 
-  
+Check if your forest has been created
+
+```
+GET-ADDomain
+```
+
+image 6
+
+You can see next to forest that it reflects what you set it to
+
+To add new users to the AD using the following command
+
+```
+New-ADUser -Name [Username] -AccountPassword(Read-Host -AsSecureString AccountPassword) -PassThru | Enable-ADAccount
+
+Add-ADGroupMember -Identity "Domain Admins" -Member Connor-adm
+
+```
+
+
+## DNS
+
+Next DNS needs to be created This is done with the following set of commands
+
+```
+Install-WindowsFeature DNS -IncludeManagementTools
+```
+
+Check that it is installed using the following cmd
+
+```
+Get-WindowsFeature | where {($_.name -like “DNS”)}
+```
+ image 7
+
+once we know that it has been sucessfully installed we can make the DNS primary zone and DNS forwarder
+
+```
+Add-DnsServerPrimaryZone -NetworkID 10.0.17.0/24 -ZoneFile “10.0.17.3.in-addr.arpa.dns”
+
+Add-DnsServerForwarder -IPAddress 8.8.8.8 -PassThru
+```
+to test your DNS use
+
+```
+Test-DnsServer -IPAddress 10.0.17.4 -ZoneName "vsphere.connor.local"
+```
