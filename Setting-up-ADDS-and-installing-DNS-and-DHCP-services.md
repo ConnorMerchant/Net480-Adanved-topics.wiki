@@ -140,3 +140,6 @@ Add-DhcpServerInDC -DnsName dc1.connor.local -IpAddress 10.0.17.4
 
 image 10
 
+
+To get deliverables you need to ensure that xubuntu is set with DNS for dc1 and the search domain is connor.local
+
