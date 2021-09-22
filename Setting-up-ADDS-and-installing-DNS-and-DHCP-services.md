@@ -64,12 +64,17 @@ You can see next to forest that it reflects what you set it to
 To add new users to the AD using the following command
 
 ```
-New-ADUser -Name [Username] -AccountPassword(Read-Host -AsSecureString AccountPassword) -PassThru | Enable-ADAccount
+New-ADUser -Name Connor-adm -AccountPassword(Read-Host -AsSecureString AccountPassword) -PassThru | Enable-ADAccount
 
-Add-ADGroupMember -Identity "Domain Admins" -Member Connor-adm
+Add-ADGroupMember -Identity "Domain Admins" -Members Connor-adm
+
+Get-ADGroupMember "Domain Admins" 
+
 
 ```
 
+
+Image 8
 
 ## DNS
 
@@ -89,12 +94,49 @@ Get-WindowsFeature | where {($_.name -like “DNS”)}
 once we know that it has been sucessfully installed we can make the DNS primary zone and DNS forwarder
 
 ```
-Add-DnsServerPrimaryZone -NetworkID 10.0.17.0/24 -ZoneFile “10.0.17.3.in-addr.arpa.dns”
+Add-DnsServerPrimaryZone -NetworkID 10.0.17.0/24 -ZoneFile “17.0.10.in-addr.arpa.dns”
 
 Add-DnsServerForwarder -IPAddress 8.8.8.8 -PassThru
 ```
 to test your DNS use
 
 ```
-Test-DnsServer -IPAddress 10.0.17.4 -ZoneName "vsphere.connor.local"
+Test-DnsServer -IPAddress 10.0.17.4 -ZoneName "connor.local"
 ```
+
+Image 9
+
+Now we are going to create an A Record and a PTR record for our vcenter.
+
+```
+Add-DnsServerResourceRecordA -Name "vcenter" -ZoneName "connor.local" -IPv4Address "172.18.99.27" 
+
+Add-DnsServerResourceRecordPtr -Name "vcenter" -ZoneName "17.0.10.in-addr.arpa" -PtrDomainName "vcenter.connor.local"
+```
+
+## RDP
+
+RDP needs to be enabled as well and this is done with the following cmd
+
+```
+Set-ItemProperty -Path 'HKLM:\System\CurrentControlSet\Control\Terminal Server' -name "fDenyTSConnections" -value 0
+```
+
+
+## DHCP
+
+DHCP is set using the following commands this will also create a scope for 10.0.17.101-150
+
+
+```
+Install-WindowsFeature DHCP -IncludeManagementTools
+
+Add-DHCPServerv4Scope -Name “WKS Scope” -StartRange 10.0.17.101 -EndRange 10.0.17.150 -SubnetMask 255.255.255.0 -State Active
+
+Set-DHCPServerv4OptionValue -ScopeID 10.0.17.0 -DnsDomain connor.local -DnsServer 10.0.17.4 -Router 10.0.17.2
+
+Add-DhcpServerInDC -DnsName dc1.connor.local -IpAddress 10.0.17.4
+```
+
+image 10
+
