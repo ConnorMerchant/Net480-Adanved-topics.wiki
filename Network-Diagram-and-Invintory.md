@@ -1,5 +1,5 @@
 
-
+![](https://github.com/ConnorMerchant/Net480-Adanved-topics/blob/main/Connor%20Merchant480-Network.png)
 
 
 | System| Network | IP | Setups|
