@@ -31,7 +31,7 @@ You can check that the user has been created and is in the proper group by using
 Get-LocalGroupMember -Group Administrators 
 ```
 
-Image 2
+![](https://github.com/ConnorMerchant/Net480-Adanved-topics/blob/main/M2%202.PNG)
 
 Next thing we need is to install SSH onto the server for remote access and management.Use the following command to do that.
 
@@ -70,11 +70,11 @@ C:\Windows\System32\Sysprep\sysprep.exe /oobe /generalize /unattend:C:\unattend.
 
 If this error occurs reboot your system and try again
 
-image 3
+![](https://github.com/ConnorMerchant/Net480-Adanved-topics/blob/main/M2%203.PNG)
 
 if it was successful it will show this.
 
-image 4 
+![](https://github.com/ConnorMerchant/Net480-Adanved-topics/blob/main/M2%204.PNG)
 
 Once this goes through your machine will power down.
 
