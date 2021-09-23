@@ -1,6 +1,6 @@
 We are going to use xubuntu to create vsphere. We need to first mount mount the drive for Vsphere onto xubuntu from vmware this is done like it has been in ever other lab. Once it is complete it will show up on xubuntu desktop 
 
-Image 4 
+![](https://github.com/ConnorMerchant/Net480-Adanved-topics/blob/main/M3%204.PNG)
 
 Right click and mount it. To install go into terminal use the following cmds
 
@@ -13,11 +13,11 @@ cd /media/VWware\ VCSA/vcsa-ui-installer/lin64
 
 From here you need to follow the installer user the image bellow to ensure you have the correct settings 
 
-image 2
+![](https://github.com/ConnorMerchant/Net480-Adanved-topics/blob/main/M3%202.PNG)
 
 For the second part of the installer use the following image to ensure your settings are correct
 
-image 3
+![](https://github.com/ConnorMerchant/Net480-Adanved-topics/blob/main/M3%203.PNG)
 
 
 Now you can use vSphere on your web browser. For the remaining configurations we need to go there.
@@ -28,5 +28,5 @@ This is done by right clicking and then adding host. Here you need to enter the 
 
 Once completed it will look like this.
 
-image 5
+![](https://github.com/ConnorMerchant/Net480-Adanved-topics/blob/main/M3%205.PNG)
 
