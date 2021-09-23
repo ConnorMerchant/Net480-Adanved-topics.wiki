@@ -111,7 +111,7 @@ Now we are going to create an A Record and a PTR record for our vcenter.
 ```
 Add-DnsServerResourceRecordA -Name "vcenter" -ZoneName "connor.local" -IPv4Address "10.0.17.3" 
 
-Add-DnsServerResourceRecordPtr -Name "vcenter" -ZoneName "17.0.10.in-addr.arpa" -PtrDomainName "vcenter.connor.local"
+Add-DnsServerResourceRecordPtr -Name "3" -ZoneName "17.0.10.in-addr.arpa" -PtrDomainName "vcenter.connor.local"
 ```
 
 ## RDP
