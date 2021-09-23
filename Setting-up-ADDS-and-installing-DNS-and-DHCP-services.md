@@ -46,7 +46,7 @@ Install-ADDSForest -DomainName “yourname.local”
 
 It will then prompt you for a password and will need to restart 
 
-image 5
+![](https://github.com/ConnorMerchant/Net480-Adanved-topics/blob/main/M2%205.PNG)
 
 
 Give your server time to restart and connect in again using ssh
@@ -57,7 +57,7 @@ Check if your forest has been created
 GET-ADDomain
 ```
 
-image 6
+![](https://github.com/ConnorMerchant/Net480-Adanved-topics/blob/main/M2%206.PNG)
 
 You can see next to forest that it reflects what you set it to
 
@@ -74,7 +74,7 @@ Get-ADGroupMember "Domain Admins"
 ```
 
 
-Image 8
+![](https://github.com/ConnorMerchant/Net480-Adanved-topics/blob/main/M2%208.PNG)
 
 ## DNS
 
@@ -89,7 +89,7 @@ Check that it is installed using the following cmd
 ```
 Get-WindowsFeature | where {($_.name -like “DNS”)}
 ```
- image 7
+![](https://github.com/ConnorMerchant/Net480-Adanved-topics/blob/main/M2%207.PNG)
 
 once we know that it has been sucessfully installed we can make the DNS primary zone and DNS forwarder
 
@@ -104,7 +104,7 @@ to test your DNS use
 Test-DnsServer -IPAddress 10.0.17.4 -ZoneName "connor.local"
 ```
 
-Image 9
+![](https://github.com/ConnorMerchant/Net480-Adanved-topics/blob/main/M2%209.PNG)
 
 Now we are going to create an A Record and a PTR record for our vcenter.
 
@@ -138,7 +138,7 @@ Set-DHCPServerv4OptionValue -ScopeID 10.0.17.0 -DnsDomain connor.local -DnsServe
 Add-DhcpServerInDC -DnsName dc1.connor.local -IpAddress 10.0.17.4
 ```
 
-image 10
+![](https://github.com/ConnorMerchant/Net480-Adanved-topics/blob/main/M2%2010.PNG)
 
 
 To get deliverables you need to ensure that xubuntu is set with DNS for dc1 and the search domain is connor.local
