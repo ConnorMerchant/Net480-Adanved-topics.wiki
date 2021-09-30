@@ -1,6 +1,6 @@
 To your vsphere to your domain go up to menu, select administaration and scroll down to single sign on and select configuration then Active directory domain.
 
-Image 1
+![](https://github.com/ConnorMerchant/Net480-Adanved-topics/blob/main/M4%201.PNG)
 
 then join AD and enter information for you network. I used connor.local and connor-adm and left the OU blank
 
@@ -9,7 +9,7 @@ once you have joing restart vshpere. You can access this by going to your vspher
 
 Once this reboot is finished we need to add an Identity source that is our AD it is in the same configuration area as joining a domain. it auto populated for our needs set this to default. 
 
-Image 2
+![](https://github.com/ConnorMerchant/Net480-Adanved-topics/blob/main/M4%202.PNG)
 
 Now we need to add group perms so that domain admins also have adm controls on vsphere go to the single sign on and then users and groups. From here go to groups and select administrators and then add members.
 
@@ -21,4 +21,4 @@ Log out as administrator and log in as your domain adm account.
 
 To license you need to right click on the vcenter and assign license and then do the same for vSphere When completed it will looks like this.
 
-image 4.
+![](https://github.com/ConnorMerchant/Net480-Adanved-topics/blob/main/M4%204.PNG)
