@@ -5,7 +5,7 @@ sudo snap install powershell --classic
 pwsh
 ```
 
-image 8
+![](https://github.com/ConnorMerchant/Net480-Adanved-topics/blob/main/m4%208.PNG)
 
 Now in powershell we can install powerscli using the following.
 
@@ -15,7 +15,7 @@ Get-Module VMware.PowerCLI -ListAvailable
 
 ```
 
-image 9
+![](https://github.com/ConnorMerchant/Net480-Adanved-topics/blob/main/m4%209.PNG)
 
 we also will ignore invalid certs because we dont have a CA
 
@@ -30,11 +30,11 @@ Now to connect powershell to vcenter
 Connect-VIserver -Server vcenter.connor.local
 ```
 
-image 10
+![](https://github.com/ConnorMerchant/Net480-Adanved-topics/blob/main/m4%2010.PNG)
 
 Now go back to vsphere and we are going to create a new folder for base vms and we are going to drag the base vm into it. Creating the fould is just right clicking and creating a new folder for vms and templates.
 
-image 11
+![](https://github.com/ConnorMerchant/Net480-Adanved-topics/blob/main/m4%2011.PNG)
 
 
 now in powershell on our ubuntu box we are going to use the base vm to create clones using powershell
@@ -52,7 +52,7 @@ $newvm = New-VM -Name "fog" -VM $base_vm -LinkedClone -ReferenceSnapshot $snapsh
 
 ```
 
-image 12
+![](https://github.com/ConnorMerchant/Net480-Adanved-topics/blob/main/m4%2012.PNG)
 
 Now the VM is created we can set its network adapter 
 
@@ -66,5 +66,4 @@ Now we can start the VM
 $newvm | Start-VM
 ```
 
-image 13 
-
+![](https://github.com/ConnorMerchant/Net480-Adanved-topics/blob/main/m4%2013.PNG)
