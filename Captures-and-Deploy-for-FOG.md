@@ -7,11 +7,18 @@ Now we are going to make full clones out of the snapshots we took earlier. To do
 ```
 $server="vcenter.connor.local"
 Connect-VIServer($vcenter)
-$vmGet-VM -Name xubuntu-wan
+$vmGet-VM -Name xubuntu-base
 $snapshot = Get-Snapshot -VM $vm -Name "Base"
+$vmhost = Get-VMHost -Name 192.168.3.12
+$ds = Get-Datastore -Name datastore2-super2
+$linkedname = "{0}.linked" -f $vm.name
+$linkedvm = New-VM - LinkedClone -Name $linkedname -VM $vm -ReferenceSnapshot $snapshot -VMHost $vmhost -Datastore $ds
+$newvm = New-VM - Name "xubuntu-20.4-base" -VM $linkedvm -VMHost $vmhost -Datastore $ds
+$linkedvm| Remove-VM
 ```
-image 7
 
-```
-$vmhost
-```
+This will create the clone and remove the linked clone from here you should be able to see the base in vSphere. Drag the base into your base vm folder.
+
+image 8
+
+Now we can create a capture target of xubuntu.
