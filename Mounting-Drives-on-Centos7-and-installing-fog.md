@@ -44,7 +44,7 @@ you want to be able to see lost+found like in the image above. Now we are going 
 firewall-cmd --zone=public --permanent --add-service=ssh
 ```
 
-image 4
+![](https://github.com/ConnorMerchant/Net480-Adanved-topics/blob/main/m5%204.PNG)
 
 
 Now we can install Fog onto the box. We are pulling it down from github this can be done as normal user.
@@ -69,7 +69,7 @@ first thing we need to do now is change the password for fog this is found under
 
 the Dashboard should show all green now and fog is good to go.
 
-iamge 5
+![](https://github.com/ConnorMerchant/Net480-Adanved-topics/blob/main/m5%205.PNG)
 
 
 
