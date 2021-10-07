@@ -44,10 +44,14 @@ image 12
 Go back into Vshpere and boot the machine again to bios and it will capture the whole image once its done power off the machine and check in fog if the image was captured the size will be much larger than originally. 
 
 image 15
-Now you can create a new vm and have it deploy using fog. Create a vm with setting that align with the ones bellow. Make sure it boots to bios. 
+Now you can create a new vm and have it deploy using fog. Create a vm with your desired settings it does not need to boot to an ISO because it will go to fog. Make sure it boots to bios. 
 
-image 14
-
-From there select quick deploy and choose your image. it will pull the image from fog and will look like this 
+Set it to network boot like we did before.Once you get to the fog menu select quick deploy and choose your image. it will pull the image from fog and will look like this 
 
 image 13
+
+### Trouble shooting and notes
+
+There was a few times when I just needed to make new base images and clones. I am unsure why and the Professor said it would be easier to create a new base than to fix the one that was already created. 
+
+The second OS I did this for was Centos because I already had a base image for it. 
