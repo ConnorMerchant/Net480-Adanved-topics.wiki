@@ -31,4 +31,23 @@ before booting up the target go into fog and set up space and parameters in fog 
 image 10
 
 
-Now we need to register the clone as a capture target. to do this go back into vsphere and boot up the clone target 
+Now we need to register the clone as a capture target. to do this go back into vsphere and boot up the clone target. In the Bios go to boot and then set boot to network boot first and use f10 to save and exit.
+
+image 11
+
+when it reboots in the pixie menu go down to quick regestration and inventory. Once you select this TURN THE VM off in vsphere once it has gone through the whole inventory.
+
+Now go back to fog and select the host icon and select your host and use the yellow icon to create a capture.in this menu change hot image to xubuntu-20.4-(1). Than go to tasks select hosts and then select the yellow capture button again.
+
+image 12
+
+Go back into Vshpere and boot the machine again to bios and it will capture the whole image once its done power off the machine and check in fog if the image was captured the size will be much larger than originally. 
+
+image 15
+Now you can create a new vm and have it deploy using fog. Create a vm with setting that align with the ones bellow. Make sure it boots to bios. 
+
+image 14
+
+From there select quick deploy and choose your image. it will pull the image from fog and will look like this 
+
+image 13
