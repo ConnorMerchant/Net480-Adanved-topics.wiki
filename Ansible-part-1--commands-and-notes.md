@@ -53,4 +53,4 @@ Get better at scripting. The completed utils script does show a lot of features 
 When setting up a vyos base make sure to install the OS from it being live, delete the interface make addressed with ''' del inter ether eth0 hw-id ``` not the exact command but tab will help ensure its good, set ssh and set address to dhcp as well. 
 
 ### Calling functions properly from the script
-use ''' . ./ ''' to load the script then you can call functions out of it instead of setting the function to auto call the functions in the script. 
+use ``` . ./ ``` to load the script then you can call functions out of it instead of setting the function to auto call the functions in the script. 
