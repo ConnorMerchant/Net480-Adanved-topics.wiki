@@ -42,7 +42,7 @@ Start-Service sshd
 
 Set-Service -Name sshd -StartupType Automatic
 
-Set-ItemProperty "HKLM:\Software\Microsoft\Poershell\1\ShellIds" -Name ConsolePrompting -Value $true
+Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true
 
 New-ItemProperty -Path HKLM:\Software\OpenSSH -Name DefaultShell -Value "c:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force
 
