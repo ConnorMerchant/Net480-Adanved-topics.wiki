@@ -24,3 +24,5 @@ The last playbook we ran was to create the OUs needed for our domain. The playbo
 # Reflections
 
 I need to read my notes better. The issues I did run into were easily fixed by some basic trouble shooting. Ansible is surprisingly good at letting you know exactly where the problem lays. I did have a bit of issue with pathing for one thing but reading the errors pointed me right were I needed to look. This is another lab that really hammers home the importance of ansible and how good it is for creating things. The trick with setting a dhcp reservation was something that was nifty and I would like to use more of in the future. 
+
+small issue with visual code uploading things to github I need to give perms to it. 
