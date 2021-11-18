@@ -5,11 +5,11 @@ The point of this project is to create a playbook that would essentially have co
 
 You need to set next hop for this firewall like we did with the last one. If we wanted it to be on the blue network we would need to set that as well
 
-'''
+```
 set protocols static route 10.0.12.0/24 next-hop 10.0.17.201
 commit
 save
-'''
+```
 
 ## Config
 
