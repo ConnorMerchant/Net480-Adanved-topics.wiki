@@ -1,4 +1,4 @@
-#Intro
+# Intro
 The point of this project is to create a playbook that would essentially have completed the firewall portion of  sec350 midterm.
 
 ## 480-FW 
