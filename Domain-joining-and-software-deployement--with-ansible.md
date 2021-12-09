@@ -17,7 +17,7 @@ After that we ran a config playbook located [here]() that adjusts power settings
 
 The software installer playbook is [here]() and ran very smooth all I needed to do was point to the correct files after downloading msi installers.
 
-#Issues
+# Issues
 
 My major issue was not setting up my wks base properly at first. This took some time to realize but after some troubleshooting I realized that my issue came about from ansible sshing into cmd instead of powershell.In the future I will make sure to keep that in mind.
 
